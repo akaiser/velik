@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flame/components.dart';
 import 'package:velik/_constants.dart';
 
@@ -14,7 +12,7 @@ class ParallaxProvider {
         //baseVelocity: Vector2(0, -5),
         baseVelocity: Vector2(0, 0),
         velocityMultiplierDelta: Vector2(1.5, 1),
-        filterQuality: FilterQuality.none,
+        filterQuality: .none,
       );
 
   // ignore: use_setters_to_change_properties

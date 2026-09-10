@@ -14,7 +14,7 @@ void main() {
       backgroundBuilder: (_) => const Sun(),
       overlayBuilderMap: <String, OverlayWidgetBuilder<Game>>{
         _controlsOverlay: (_, game) => Padding(
-          padding: const EdgeInsets.all(8),
+          padding: const .all(8),
           child: Controls(
             slower: game.slower,
             faster: game.faster,

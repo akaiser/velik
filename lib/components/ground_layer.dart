@@ -4,11 +4,7 @@ import 'package:flame/components.dart';
 import 'package:velik/_constants.dart';
 
 class GroundLayer extends RectangleComponent {
-  GroundLayer()
-    : super(
-        anchor: Anchor.topLeft,
-        paint: Paint()..color = groundColor,
-      );
+  new() : super(anchor: .topLeft, paint: Paint()..color = groundColor);
 
   void adopt(Vector2 gameSize) {
     this
@@ -36,10 +32,10 @@ extension on RectangleComponent {
 
       if (angle > 0) {
         _setX(size.x / 2);
-        _setAnchor(Anchor.topRight);
+        _setAnchor(.topRight);
       } else {
         _setX(0);
-        _setAnchor(Anchor.topLeft);
+        _setAnchor(.topLeft);
       }
     }
   }

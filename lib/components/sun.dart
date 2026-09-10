@@ -2,9 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:velik/_constants.dart';
 import 'package:velik/util/build_context_ext.dart';
 
-class Sun extends StatefulWidget {
-  const Sun({super.key});
-
+class const Sun({super.key}) extends StatefulWidget {
   @override
   State<Sun> createState() => _SunState();
 }
@@ -21,16 +19,14 @@ class _SunState extends State<Sun> {
   }
 }
 
-class _Sun extends StatelessWidget {
-  const _Sun();
-
+class const _Sun() extends StatelessWidget {
   @override
   Widget build(BuildContext context) => SizedBox(
     width: sunSize,
     height: sunSize,
     child: DecoratedBox(
       decoration: BoxDecoration(
-        shape: BoxShape.circle,
+        shape: .circle,
         color: sunColor,
         boxShadow: [
           BoxShadow(
