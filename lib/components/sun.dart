@@ -14,28 +14,24 @@ class _SunState extends State<Sun> {
     return Positioned(
       top: screenSize.height / 3,
       left: screenSize.width / 2 - sunSize / 2,
-      child: const _Sun(),
+      child: const SizedBox(width: sunSize, height: sunSize, child: _Sun()),
     );
   }
 }
 
 class const _Sun() extends StatelessWidget {
   @override
-  Widget build(BuildContext context) => SizedBox(
-    width: sunSize,
-    height: sunSize,
-    child: DecoratedBox(
-      decoration: BoxDecoration(
-        shape: .circle,
-        color: sunColor,
-        boxShadow: [
-          BoxShadow(
-            color: sunShadowColor.withValues(alpha: 0.8),
-            blurRadius: 50,
-            spreadRadius: 10,
-          ),
-        ],
-      ),
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      shape: .circle,
+      color: sunColor,
+      boxShadow: [
+        BoxShadow(
+          color: sunShadowColor.withValues(alpha: 0.8),
+          blurRadius: 50,
+          spreadRadius: 10,
+        ),
+      ],
     ),
   );
 }
